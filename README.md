@@ -4,7 +4,7 @@
 [![QGIS Version](https://img.shields.io/badge/QGIS-3.x-green)](https://qgis.org)
 [![Version](https://img.shields.io/badge/Version-0.1.0-blue)](https://github.com/MohamedShamroukh/QGIS-pip-manager/releases)
 
-## Description
+## Description:
 
 The **QGIS Pip Manager** plugin is a powerful utility designed to simplify Python package management directly within your QGIS environment. It provides a robust, tabbed user interface for searching, installing, uninstalling, upgrading, downgrading, and managing Python packages using `pip` — all without touching the command line.
 
